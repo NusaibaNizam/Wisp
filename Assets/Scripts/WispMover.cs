@@ -21,7 +21,8 @@ public class WispMover : MonoBehaviour
         {
             Vector3 fingerPosition = Camera.main.ScreenToWorldPoint(Pointer.current.position.ReadValue());
             fingerPosition.z = 0;
-            direction = (fingerPosition - transform.position).normalized;
+            float pullStrength = Mathf.Clamp01(Vector2.Distance(fingerPosition, transform.position)/0.3f);
+            direction = (fingerPosition - transform.position).normalized * pullStrength;
         }
         else
         {
