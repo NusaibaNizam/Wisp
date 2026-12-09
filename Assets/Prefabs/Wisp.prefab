@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5379337385433667586}
   - component: {fileID: 3730670754803358692}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Spot Light 2D
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -119,7 +119,7 @@ GameObject:
   - component: {fileID: 4070962576076448078}
   - component: {fileID: 3477487649125970726}
   - component: {fileID: 7777778722269666539}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2453,7 +2453,7 @@ GameObject:
   - component: {fileID: 5174287058053847837}
   - component: {fileID: 8299094827762564693}
   - component: {fileID: 5727444783650552302}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Spark
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4790,7 +4790,8 @@ GameObject:
   - component: {fileID: 6707551872110764560}
   - component: {fileID: 4317040337446021396}
   - component: {fileID: 6628899583196383091}
-  m_Layer: 0
+  - component: {fileID: 7283885825641592889}
+  m_Layer: 3
   m_Name: Wisp
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4966,3 +4967,15 @@ MonoBehaviour:
   flickerSpeed: 10
   minBrightness: 0.4
   maxBrightness: 1.4
+--- !u!114 &7283885825641592889
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4937972598684518185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d677765fd821c4229b0d28b75fe80705, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WispSplit
